@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Acallento Café &amp; Doce | Café e doce no Centro de Juiz de Fora</title>
+<meta name="description" content="Crepe, chocolate quente, cappuccino, quiche e bomba de chocolate na Rua Halfeld, Juiz de Fora. Monte seu pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#1f100a;--cafe2:#2e1810;--terra:#b4502c;--terra-esc:#8f3a1c;--louca:#1f5d8c;--caramelo:#d29a45;--creme:#faf1e3;--creme2:#f1e2cb;--sp:72px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--creme);color:var(--cafe);line-height:1.55;font-size:16px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Yeseva One',Georgia,serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding-block:var(--sp)}
+.rot{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:14px;color:var(--terra-esc)}
+.esc .rot{color:var(--caramelo)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--caramelo);color:var(--cafe);font-weight:700;text-decoration:none;border-radius:4px;border:2px solid var(--caramelo);box-shadow:4px 4px 0 var(--terra)}
+.bt.v{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+.bt.t{background:var(--terra-esc);border-color:var(--terra-esc);color:#fff;box-shadow:4px 4px 0 var(--cafe)}
+.menu{position:sticky;top:0;z-index:20;background:var(--cafe);color:var(--creme);border-bottom:3px solid var(--terra)}
+.menu .w{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:12px}
+.menu b{font-family:'Yeseva One',serif;font-weight:400;font-size:20px}
+.menu .bt{min-height:42px;padding:0 18px;font-size:14px;box-shadow:none}
+.topo{background:var(--cafe);color:var(--creme);padding:0}
+.topo .foto{position:relative}
+.topo .foto img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.topo .tx{padding:44px 0 64px}
+.topo h1{font-size:clamp(40px,11.4vw,76px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--caramelo)}
+.topo p.l{font-size:18px;max-width:34ch;opacity:.92;margin-bottom:28px}
+.topo .bs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.fio{height:14px;background:repeating-linear-gradient(90deg,var(--terra) 0 22px,var(--caramelo) 22px 44px)}
+.faixa{background:var(--caramelo);color:var(--cafe);padding:30px 0}
+.faixa .w{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center}
+.faixa strong{font-family:'Yeseva One',serif;font-weight:400;font-size:64px;line-height:1;grid-row:span 2}
+.faixa span{font-weight:600}
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(34px,9vw,56px);margin-bottom:12px}
+.vit .sub{max-width:46ch;margin-bottom:36px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.card{min-width:0;background:#fff;border:2px solid var(--cafe);box-shadow:8px 8px 0 var(--terra)}
+.card .pic{overflow:hidden}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card .c{padding:20px 20px 24px}
+.card h3{font-size:28px;margin-bottom:8px}
+.card p{margin-bottom:18px;font-size:15.5px}
+.card .bt{min-height:48px;padding:0 22px;font-size:15px;box-shadow:none}
+.loja{background:var(--terra-esc);color:#fff}
+.loja .g{display:grid;gap:32px;align-items:center}
+.loja .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border:4px solid var(--cafe)}
+.loja h2{font-size:clamp(34px,9vw,54px);margin-bottom:16px}
+.loja .rot{color:#ffe2c4}
+.loja p{max-width:44ch;margin-bottom:12px;font-size:17px}
+.loja p.rot{font-size:12px;margin-bottom:14px}
+.frase{background:var(--cafe);color:var(--creme)}
+.frase p{font-family:'Yeseva One',serif;font-size:clamp(32px,8.4vw,60px);line-height:1.14;max-width:20ch}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.gal figure{min-width:0;overflow:hidden;border:2px solid var(--cafe)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .a{aspect-ratio:3/4}.gal .b{aspect-ratio:1/1}.gal .c2{grid-column:span 2;aspect-ratio:16/10}
+.dep{background:var(--louca);color:#fff}
+.dep .rot{color:#ffe2b5}
+.dep .ls{display:grid;gap:22px;margin-top:26px}
+.dep blockquote{background:var(--creme);color:var(--cafe);padding:26px 24px;border-radius:2px;box-shadow:6px 6px 0 var(--cafe)}
+.dep blockquote p{font-size:16.5px;margin-bottom:14px}
+.dep cite{font-style:normal;font-weight:700;font-size:14px;color:var(--louca)}
+.dep .es{color:var(--terra-esc);letter-spacing:.2em;font-size:15px;margin-bottom:8px}
+.ped .caixa{background:#fff;border:2px solid var(--cafe);box-shadow:8px 8px 0 var(--caramelo);padding:26px 20px;margin-top:26px;max-width:720px}
+fieldset{border:0;padding:0;min-width:0}
+legend{font-weight:700;font-size:18px;margin-bottom:14px}
+.ped fieldset{display:grid;gap:10px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 16px;border:2px solid var(--cafe);background:var(--creme);font-weight:500}
+.ped label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--caramelo)}
+.ped label:has(:focus-visible){outline:3px solid var(--louca);outline-offset:2px}
+.ped label[for=det]{display:block;margin:22px 0 8px;font-weight:600}
+.ped input[type=text]{padding:0 14px;border:2px solid var(--cafe);background:var(--creme);font-family:inherit;border-radius:0}
+.ped [data-msg]{margin:20px 0;padding:14px 16px;background:var(--creme2);border-left:5px solid var(--terra);font-size:15px}
+.ped .bt{width:100%}
+.duv{background:var(--cafe2);color:var(--creme)}
+.duv details{border-top:1px solid rgba(250,241,227,.28)}
+.duv details:last-of-type{border-bottom:1px solid rgba(250,241,227,.28)}
+.duv summary{font-weight:600;font-size:17px;padding:10px 0}
+.duv details p{padding:0 0 20px;max-width:56ch;opacity:.92}
+.duv .ls{margin-top:24px}
+.hor{background:var(--creme2)}
+.hor .g{display:grid;gap:32px}
+.hor dl{display:grid;grid-template-columns:1fr auto;gap:0}
+.hor dt,.hor dd{padding:13px 0;border-bottom:2px solid var(--cafe);font-weight:500}
+.hor dd{font-weight:700;text-align:right}
+.hor address{font-style:normal;font-size:18px;margin-bottom:20px}
+.hor .bs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.hor .bt.o{background:transparent;color:var(--cafe);border-color:var(--cafe);box-shadow:none}
+footer{background:var(--cafe);color:var(--creme);padding:40px 0 124px;font-size:14px}
+footer b{font-family:'Yeseva One',serif;font-weight:400;font-size:22px;display:block;margin-bottom:6px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;transform:translateY(170%);transition:transform .3s cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}
+.fixo .bt{width:100%}
+@media(min-width:900px){
+ :root{--sp:104px}
+ .topo .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;position:absolute;inset:0}
+ .topo .tx{display:flex;flex-direction:column;justify-content:center;padding:80px 48px 80px 0;margin:0 0 0 max(20px,calc((100vw - 1120px)/2));width:auto}
+ .topo .bs{flex-direction:row}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .loja .g{grid-template-columns:1.1fr 1fr}
+ .gal .gr{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .c2{grid-column:span 2}
+ .dep .ls{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hor .g{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+ footer{padding-bottom:40px}
+}
+</style>
+</head>
+<body>
+<header class="menu"><div class="w"><b>Acallento</b><a data-btn data-botao-topo class="bt" href="#pedido">Monte seu pedido</a></div></header>
+
+<section class="topo esc">
+ <div class="g">
+  <div class="foto" data-abre="0"><img src="img/topo.jpg" width="1200" height="992" alt="Crepe com morangos e calda de chocolate em prato azul e branco"></div>
+  <div class="tx w">
+   <p class="rot" data-abre="1">Café &amp; Doce · Rua Halfeld, Juiz de Fora</p>
+   <h1 data-abre="2">Café quente,<br><em>doce bom</em> e<br>mesa pronta.</h1>
+   <p class="l" data-abre="3">Crepe de morango, chocolate quente com chantilly, cappuccino, quiche e bomba de chocolate no Centro.</p>
+   <div class="bs" data-abre="4" data-cta-topo>
+    <a data-btn class="bt" href="#pedido">Monte seu pedido</a>
+    <a data-btn class="bt v" href="#vitrine">Ver o que tem</a>
+   </div>
+  </div>
+ </div>
+</section>
+<div class="fio"></div>
+
+<div class="faixa"><div class="w"><strong>4,7</strong><span>nota no Google</span><span>466 avaliações de clientes</span></div></div>
+
+<section class="vit" id="vitrine"><div class="w">
+ <p class="rot">Da vitrine para a mesa</p>
+ <h2>Escolha o seu</h2>
+ <p class="sub">Seis para começar. Toque em pedir e a mensagem já vai pronta para o WhatsApp da casa.</p>
+ <div class="grade">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v1.jpg" width="1200" height="1200" loading="lazy" alt="Crepe com morangos, chantilly e calda de chocolate"></div><div class="c"><h3>Crepe de morango</h3><p>Morangos, chantilly e calda de chocolate com raspas por cima, servido em prato fundo.</p><a data-btn class="bt t" href="#pedido" data-item="crepe de morango">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v2.jpg" width="1200" height="1200" loading="lazy" alt="Chocolate quente com chantilly e borda de caramelo"></div><div class="c"><h3>Chocolate quente com chantilly</h3><p>Xícara com borda de caramelo, chantilly e uma folha crocante por cima.</p><a data-btn class="bt t" href="#pedido" data-item="chocolate quente com chantilly">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v3.jpg" width="1200" height="1200" loading="lazy" alt="Cappuccino com cacau polvilhado"></div><div class="c"><h3>Cappuccino</h3><p>Espuma cremosa com cacau por cima.</p><a data-btn class="bt t" href="#pedido" data-item="cappuccino">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v4.jpg" width="1200" height="1164" loading="lazy" alt="Quiche dourada em prato branco"></div><div class="c"><h3>Quiche</h3><p>Massa fina e recheio gratinado, boa companhia para o café.</p><a data-btn class="bt t" href="#pedido" data-item="quiche">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v5.jpg" width="1015" height="1200" loading="lazy" alt="Bomba de chocolate com cobertura cremosa"></div><div class="c"><h3>Bomba de chocolate</h3><p>Cobertura de chocolate cremosa, servida na embalagem da casa.</p><a data-btn class="bt t" href="#pedido" data-item="bomba de chocolate">Pedir este</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/v6.jpg" width="1200" height="1200" loading="lazy" alt="Café espresso na xícara da casa"></div><div class="c"><h3>Café espresso</h3><p>Xícara pequena com o logo da casa, no pires com colher.</p><a data-btn class="bt t" href="#pedido" data-item="café espresso">Pedir este</a></div></article>
+ </div>
+</div></section>
+
+<section class="loja"><div class="w g">
+ <div data-entra="foto"><div class="pic"><img src="img/loja.jpg" width="1200" height="900" loading="lazy" alt="Entrada da Acallento com plantas e parede cor de terracota"></div></div>
+ <div><p class="rot">O endereço</p><h2>Rua Halfeld, 735, loja 2</h2><p>No Centro de Juiz de Fora, com parede cor de terracota, plantas na porta e a vitrine acesa.</p><p>Quem já foi descreve um espaço acolhedor e aconchegante, com atendimento atencioso.</p></div>
+</div></section>
+
+<section class="frase esc"><div class="w"><p data-palavras>Café, doce e um canto acolhedor no meio do Centro.</p></div></section>
+
+<section class="gal"><div class="w">
+ <p class="rot">De pertinho</p>
+ <h2>Detalhe por detalhe</h2>
+ <div class="gr">
+  <figure class="a"><img src="img/g1.jpg" width="560" height="450" loading="lazy" alt="Morangos sobre chantilly no crepe"></figure>
+  <figure class="a"><img src="img/g4.jpg" width="600" height="550" loading="lazy" alt="Cobertura de chocolate em ondas"></figure>
+  <figure class="c2"><img src="img/g2.jpg" width="1000" height="600" loading="lazy" alt="Borda de caramelo e chantilly na xícara"></figure>
+  <figure class="c2"><img src="img/g5.jpg" width="520" height="420" loading="lazy" alt="Salgado dourado na tábua com papel da casa"></figure>
+  <figure class="c2"><img src="img/g6.jpg" width="540" height="560" loading="lazy" alt="Bomba de chocolate na bandeja branca"></figure>
+ </div>
+</div></section>
+
+<section class="dep"><div class="w">
+ <p class="rot">Quem foi, gostou</p>
+ <h2>Quem deu 5 estrelas</h2>
+ <div class="ls">
+  <blockquote><div class="es" aria-hidden="true">★★★★★</div><p>Recentemente, estive com a minha irmã para aproveitarmos o concurso Pé de Café que está ocorrendo. Pegamos o combo do concurso e tudo estava excepcional, o cappuccino estava doce e quente no ponto correto, a quiche de alho poró estava bem deliciosa e o petit gâteau perfeitamente gostoso, acompanhado de uma geleia artesanal e um picolé de amora e morango, com equilíbrio de todos os doces que copuseram a sobremesa. A experiência foi impecável, em um ambiente confortável e com bom atendimento. Sem dúvidas, um acalento para o coração.</p><cite>Davi P., no Google</cite></blockquote>
+  <blockquote><div class="es" aria-hidden="true">★★★★★</div><p>Ambiente acolhedor. Aconchegante. Eu e meus filhos encontramos pessoas maravilhosas e recomendo pelo excelente atendimento. É maravilhoso encontrar pessoas bondosas por onde passamos. Gratidão 🌻 🌻 🌻</p><cite>Claudia A., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <p class="rot">Rápido</p>
+ <h2>Monte o seu pedido</h2>
+ <p>Marque o que quer e envie. A mensagem vai escrita para o WhatsApp da Acallento.</p>
+ <div class="caixa">
+ <form data-pedido="5532988581861" data-oi="Oi, Acallento! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais as opções de hoje e os valores?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="crepe de morango">Crepe de morango</label>
+   <label><input type="checkbox" value="chocolate quente com chantilly">Chocolate quente com chantilly</label>
+   <label><input type="checkbox" value="cappuccino" checked>Cappuccino</label>
+   <label><input type="checkbox" value="quiche">Quiche</label>
+   <label><input type="checkbox" value="bomba de chocolate">Bomba de chocolate</label>
+   <label><input type="checkbox" value="café espresso">Café espresso</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Acallento! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="bt t" href="https://wa.me/5532988581861" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+ </div>
+</div></section>
+
+<section class="duv esc"><div class="w">
+ <p class="rot">Dúvidas</p>
+ <h2>Antes de ir</h2>
+ <div class="ls">
+  <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o seu pedido" e toque em enviar. A conversa abre no WhatsApp da Acallento com tudo escrito.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp. Pergunte pelo item que quiser.</p></details>
+  <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp: (32) 98858-1861.</p></details>
+  <details><summary>Que horas abre?</summary><p>De segunda a sexta, das 10h às 19h. No sábado, das 9h às 13h. Domingo fechado.</p></details>
+  <details><summary>Onde fica?</summary><p>Rua Halfeld, 735, loja 2, no Centro de Juiz de Fora.</p></details>
+  <details><summary>Preciso reservar mesa?</summary><p>Pergunte no WhatsApp. Cliente já escreveu que, dependendo do horário, pode ter espera para sentar.</p></details>
+ </div>
+</div></section>
+
+<section class="hor"><div class="w g">
+ <div><p class="rot">Venha</p><h2>Horário e endereço</h2>
+  <address>R. Halfeld, 735 - Lj 2<br>Centro, Juiz de Fora - MG<br>CEP 36010-003</address>
+  <div class="bs"><a data-btn class="bt t" href="https://wa.me/5532988581861" target="_blank" rel="noopener">Chamar no WhatsApp</a><a data-btn class="bt o" href="https://instagram.com/acallento" target="_blank" rel="noopener">Instagram @acallento</a></div></div>
+ <dl><dt>Segunda a sexta</dt><dd>10h às 19h</dd><dt>Sábado</dt><dd>9h às 13h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
+</div></section>
+
+<footer><div class="w"><b>Acallento Café &amp; Doce</b>R. Halfeld, 735 - Lj 2 · Centro · Juiz de Fora - MG · (32) 98858-1861</div></footer>
+<div class="fixo"><a data-btn class="bt t" href="#pedido">Monte seu pedido</a></div>
+<script>
+(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s();
+document.querySelectorAll('[data-item]').forEach(function(a){a.addEventListener('click',function(){var v=a.getAttribute('data-item');document.querySelectorAll('[data-pedido] input[type=checkbox]').forEach(function(i){i.checked=(i.value===v);i.dispatchEvent(new Event('change',{bubbles:true}))})})})})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
